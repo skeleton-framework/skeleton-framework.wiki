@@ -52,8 +52,6 @@ src
     |-lists.css
     |-spacing.css
     |-typography.css
-images
- |-favicon.png
 dist
  |-skeleton.css
  |-skeleton.min.css
