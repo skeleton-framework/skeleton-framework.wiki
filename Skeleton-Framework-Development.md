@@ -1,4 +1,3 @@
-***
 ### Install Development Dependencies
 
 Skeleton Framework is developed with [node.js](https://nodejs.org), [gulp](http://gulpjs.com/), and [postcss](https://github.com/postcss/postcss).
@@ -10,6 +9,7 @@ If you don't have permissions to install, or don't want a global install of gulp
 In the project root folder run `npm install` to install the local dependencies.
 
 ***
+
 ### Development Tasks
 | gulp task | npm script | description |
 | ------------- | ------------- | ------------- |
@@ -27,6 +27,7 @@ var server = {
 ```
 
 ***
+
 ### Project Structure
 ```sh
 skeletonframework
