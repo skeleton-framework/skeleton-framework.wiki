@@ -1,11 +1,62 @@
 ## Intro
 
-The Skeleton Framework CSS strives to be minimalist and mobile first. While functional, it really shines when used as a structural underpinning (like a skeleton, eh?) for your own project.
+The Skeleton Framework CSS strives to be minimalist and mobile first. While
+functional, it really shines when used as a structural underpinning (like
+a skeleton, eh?) for your own project.
 
-To that end, you can grab pre-built versions from `dist`, or you can pull down the repo and use the simple build system to roll your own.
+To that end, you can grab pre-built versions from `dist`, or you can pull down
+the repo and use the simple build system to roll your own.
 
-Check out (Rolling Your Own)[] for details.
+Check out [Rolling Your Own]() for details.
 
 ## Boilerplate
 
-Every project starts somewhere, and yours should probably start here: the lovely [HTML5 Boiler Plate](HTMhttps://html5boilerplate.com/5BP). 
+Every project starts somewhere, and yours should probably start here: the
+lovely [HTML5 Boiler Plate](HTMhttps://html5boilerplate.com/5BP) paired with
+(at least) [normalize.css](http://necolas.github.io/normalize.css/).
+
+(This has been modified for brevity. Go get your own, full copy of the HTML5BP.)
+
+    <!doctype html>
+    <html>
+        <head>
+            <meta charset="utf-8">
+            <meta http-equiv="x-ua-compatible" content="ie=edge">
+            <title> A Fancy New Project With Skeleton </title>
+            <meta name="description" content="">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+
+            <link rel="stylesheet" href="css/normalize.css">
+            <link rel="stylesheet" href="css/skeleton.css">
+            <link rel="stylesheet" href="css/main.css">
+        </head>
+        <body>
+            <!-- ... -->
+        </body>
+    </html>
+
+Of particular note is this line
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+And these
+
+            <link rel="stylesheet" href="css/normalize.css">
+            <link rel="stylesheet" href="css/skeleton.css">
+
+Normalize creates a clean slate for Skeleton Framework and your CSS, and is
+highly recommended.
+
+## Important Details
+
+Skeleton Framework's grid system is proportioned to the root `font-size` of the
+document, respecting the browser's default out of the box. If you'd like to
+scale things up or down, be sure to set your own `font-size` on your `html`
+element.
+
+Further, Skeleton Framework sets a root `font-color` on the `body`, so that would
+be another thing worth overriding need be.
+
+## Next Steps
+
+Check out the [Grid System](), then learn about Skeleton Framework's [Utility Classes]().
