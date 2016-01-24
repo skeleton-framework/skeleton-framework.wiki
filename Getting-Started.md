@@ -55,7 +55,7 @@ scale things up or down, be sure to set your own `font-size` on your `html`
 element.
 
 Further, Skeleton Framework sets a root `font-color` on the `body`, so that would
-be another thing worth overriding need be.
+be another thing worth overriding if need be.
 
 ## Next Steps
 
