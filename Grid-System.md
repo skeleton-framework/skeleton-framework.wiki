@@ -10,11 +10,11 @@ At small screen sizes, the grid system organizes your content in a single column
 stacked straight down. As the viewport grows past each break point, your column
 managed content will begin to break out of the single column layout and float left.
 
-This means that after the layout grows, your content will render from left to
-right based on its place in your source code. The first column in a row will
+This means that after the layout grows, your columns will render from left to
+right based on their place in your source code. The first column in a row will
 render left most, second column to the right of that, next column to the right
-of that. Rows reset this action, clearing their columns and setting you up for
-your next set.
+of that, etc. Rows reset this action, clearing their columns and setting you up for
+your next row or whatever else.
 
 ## Containment
 
