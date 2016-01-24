@@ -12,7 +12,7 @@ Check out [Rolling Your Own]() for details.
 ## Boilerplate
 
 Every project starts somewhere, and yours should probably start here: the
-lovely [HTML5 Boiler Plate](HTMhttps://html5boilerplate.com/5BP) paired with
+lovely [HTML5 Boiler Plate](https://html5boilerplate.com/5BP) paired with
 (at least) [normalize.css](http://necolas.github.io/normalize.css/).
 
 (This has been modified for brevity. Go get your own, full copy of the HTML5BP.)
