@@ -1,4 +1,4 @@
-### Usage Guide
+## Usage Guide
 * [Getting Started]()
 * [Grid System]()
 * [Utility Classes]()
