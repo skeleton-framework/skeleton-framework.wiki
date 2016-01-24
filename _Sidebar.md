@@ -1,5 +1,5 @@
 ## Usage Guide
-* [Getting Started]()
+* [Getting Started](https://github.com/skeletonframework/skeletonframework/wiki/Getting-Started)
 * [Grid System]()
 * [Utility Classes]()
 * [Everything Else]()
