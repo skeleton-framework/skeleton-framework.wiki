@@ -4,4 +4,6 @@ Skeleton Framework takes its roots from the well known [Skeleton](https://github
 
 Skeleton is great! However, it is rarely updated and the developer is hardly reachable. Skeleton Framework aims to use Skeleton as a base and build upon it based on what it's users' needs are. There are several fixes in place to address a lot of Skeleton's issues, and more development is on the way.
 
+Learn how to use the Skeleton Framework in  your project [here]().
+
 Check out the development docs in this wiki to learn about Skeleton Framework [development](https://github.com/skeletonframework/skeletonframework/wiki/Skeleton-Framework-Development), [Bones](https://github.com/skeletonframework/skeletonframework/wiki/Bones), and more!
