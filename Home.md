@@ -16,7 +16,7 @@ Learn how to use the Skeleton Framework in your project
 
 ## Development
 
-Check out the development docs in this wiki to learn about Skeleton Framework
-[development](https://github.com/skeletonframework/skeletonframework/wiki/Skeleton-Framework-Development),
+Check out the development docs in this wiki to learn about
+[Skeleton Framework Development](https://github.com/skeletonframework/skeletonframework/wiki/Skeleton-Framework-Development),
 [Bones](https://github.com/skeletonframework/skeletonframework/wiki/Bones), and
 more!

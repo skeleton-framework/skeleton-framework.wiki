@@ -12,11 +12,7 @@ for details.
 
 ## Boilerplate
 
-Every project starts somewhere, and yours should probably start here: the
-lovely [HTML5 Boiler Plate](https://html5boilerplate.com) paired with
-(at least) [normalize.css](http://necolas.github.io/normalize.css/).
-
-(This has been modified for brevity. Go get your own, full copy of the HTML5BP.)
+This is all you need to get started building your own awesome stuff with Skeleton Framework.
 
     <!doctype html>
     <html>
@@ -64,7 +60,11 @@ Check out the [Grid System](https://github.com/skeletonframework/skeletonframewo
 then learn about Skeleton Framework's [Utility Classes](https://github.com/skeletonframework/skeletonframework/wiki/Utility-Classes).
 
 The Skeleton Framework touches a number of other elements without using custom
-classes, which are touched on in [Everything Else](https://github.com/skeletonframework/skeletonframework/wiki/Everything-Else).
+classes, as explained in [Everything Else](https://github.com/skeletonframework/skeletonframework/wiki/Everything-Else).
 
-Finally, if you need to create a customized version of Skeleton Framework, check out
+If you need to create a customized version of Skeleton Framework, check out
 [Roll Your Own](https://github.com/skeletonframework/skeletonframework/wiki/Roll-Your-Own).
+
+Every project starts somewhere, and yours should probably start here. 
+However, if you need more fuctionality, it is easy to couple Skeleton Framework
+with the lovely [HTML5 Boiler Plate](https://html5boilerplate.com).

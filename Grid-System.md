@@ -25,6 +25,7 @@ use a container.
 Containers are configured with a `max-width` of 1200px by default, though you can
 change this. See [Roll Your Own](https://github.com/skeletonframework/skeletonframework/wiki/Roll-Your-Own).
 
+```html
     <div class="container">
         <div class="row">
             <div class="six columns">
@@ -37,10 +38,11 @@ change this. See [Roll Your Own](https://github.com/skeletonframework/skeletonfr
             </div>
         </div>
     </div>
+```
 
 ## Row by Row, Column by Column
 
-Use rows to section of groups of columns that should break and reorder with
+Use rows to section up groups of columns that should break and reorder with
 respect to one another.
 
 Use columns to chop your content up into just that. Elements with the `column`
@@ -50,6 +52,7 @@ or `columns` class applied are sized by the addition of a count. So `one column`
 The grid, by default, is built on a system of _twelve columns_, so calculate your
 proportions accordingly.
 
+```html
     <!-- This content is laid out in three columns, 1/3 of the grid each (4 columns) -->
     <div class="row">
         <div class="four columns">
@@ -70,6 +73,7 @@ proportions accordingly.
         <div class="six columns">
         </div>
     </div>
+```
 
 ## Nesting
 
@@ -77,6 +81,7 @@ Rows and column groups nest, so you can further chop up your layout. _Keep using
 rows to group your nested columns_. Columns float, and rows clear them. In other words,
 rows will keep your layout from __looking crazy__.
 
+```html
     <div class="row">
 
         <!-- 1/2 of the grid (6 columns) -->
@@ -84,7 +89,7 @@ rows will keep your layout from __looking crazy__.
 
             <div class="row">
 
-                <!-- 1/3 of the parent column set (2 columns) -->
+                <!-- 1/3 of the parent column set (12 columns) -->
                 <div class="four columns">
 
                     <p> This content will take up 1/6 of the grid </p>
@@ -93,6 +98,7 @@ rows will keep your layout from __looking crazy__.
             </div>
         </div>
     </div>
+```
 
 ## Offset Columns
 
@@ -104,6 +110,7 @@ To that end, the grid offers offset classes for the column sets.
 Create a piece of content eight columns wide and pushed off the left edge of
 the containing element by two columns:
 
+```html
     <div class="row">
         <div class="eight columns offset-by-two">
             <h1> This is effectively centered in the layout (not text align),
@@ -111,13 +118,16 @@ the containing element by two columns:
             screens </h1>
         </div>
     </div>
+```
 
 Maybe you want a half-width column stuck to the right half of the layout:
 
+```html
     <div class="row">
         <div class="six columns offset-by-six">
         </div>
     </div>
+```
 
 ## Source Ordering (Pushing and Pulling)
 
