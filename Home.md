@@ -12,11 +12,11 @@ address a lot of Skeleton's issues, and more development is on the way.
 ## Usage
 
 Learn how to use the Skeleton Framework in your project
-[here](https://github.com/skeletonframework/skeletonframework/wiki/Getting-Started).
+[here](https://github.com/skeleton-framework/skeleton-framework/wiki/Getting-Started).
 
 ## Development
 
 Check out the development docs in this wiki to learn about
-[Skeleton Framework Development](https://github.com/skeletonframework/skeletonframework/wiki/Skeleton-Framework-Development),
-[Bones](https://github.com/skeletonframework/skeletonframework/wiki/Bones), and
+[Skeleton Framework Development](https://github.com/skeleton-framework/skeleton-framework/wiki/Skeleton-Framework-Development),
+[Bones](https://github.com/skeleton-framework/skeleton-framework/wiki/Bones), and
 more!

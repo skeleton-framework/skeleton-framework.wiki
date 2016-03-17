@@ -23,11 +23,12 @@ happily take up the entire viewport. To limit their width and center them,
 use a container.
 
 Containers are configured with a `max-width` of 1200px by default, though you can
-change this. See [Roll Your Own](https://github.com/skeletonframework/skeletonframework/wiki/Roll-Your-Own).
+change this. See [Roll Your Own](https://github.com/skeleton-framework/skeleton-framework/wiki/Roll-Your-Own).
 
 ```html
     <div class="container">
         <div class="row">
+        
             <div class="six columns">
             </div>
 
@@ -36,6 +37,7 @@ change this. See [Roll Your Own](https://github.com/skeletonframework/skeletonfr
 
             <div class="three columns">
             </div>
+            
         </div>
     </div>
 ```

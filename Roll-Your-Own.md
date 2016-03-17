@@ -1,6 +1,6 @@
 Make your own Skeleton!
 
-Clone the repo or grab a zip/tarball of the [latest release](https://github.com/skeletonframework/skeletonframework/releases). Unpack it if you need to (for `.zip` and `.tar.gz` archives), `cd` into the project directory, and `npm install`.
+Clone the repo or grab a zip/tarball of the [latest release](https://github.com/skeleton-framework/skeleton-framework/releases). Unpack it if you need to (for `.zip` and `.tar.gz` archives), `cd` into the project directory, and `npm install`.
 
 It comes with a prebuilt version in the `dist` directory, but if you have particular needs, you can use the included build process to reprocess the css files and create a custom version.
 

@@ -2,7 +2,7 @@ The Skeleton Framework comes with a set of simple utility classes for making you
 
 In the examples below we use certain tags, but you can use what you want.
 
-This is a little long. If you don't want to read any further, check out the [source](https://github.com/skeletonframework/skeletonframework/blob/master/src/css/_utils.css)!
+This is a little long. If you don't want to read any further, check out the [source](https://github.com/skeleton-framework/skeleton-framework/blob/master/src/css/_utils.css)!
 
 ### Widths
 Cause an element to be the width of it's container 

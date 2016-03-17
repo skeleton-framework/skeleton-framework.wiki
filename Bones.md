@@ -1,6 +1,6 @@
 Bones build skeletons!
 
-You can find a list of Bones over at the [bones](https://github.com/skeletonframework/bones) repo.
+You can find a list of Bones over at the [bones](https://github.com/skeleton-framework/bones) repo.
 
 Bones are plug and play components that one or more of the below.
 1. Add extra funtionality to Skeleton, 
@@ -8,7 +8,7 @@ Bones are plug and play components that one or more of the below.
 3. Add Skeleton styles to certain components/modules.
 
 
-One example is the [Skeleton Pikaday Bone](https://github.com/skeletonframework/skeleton-pikaday).
+One example is the [Skeleton Pikaday Bone](https://github.com/skeleton-framework/skeleton-pikaday).
 It actually does numbers 2 and 3.
 Skeleton Pikaday includes 2 drop in components for use with Skeleton Framework and [Pikaday](https://github.com/dbushell/Pikaday).
 The default styling included with Pikaday doesn't really play well with Skeleton Framework.
