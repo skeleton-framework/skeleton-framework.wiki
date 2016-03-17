@@ -30,7 +30,7 @@ var server = {
 
 ### Project Structure
 ```sh
-skeletonframework
+skeleton-framework
 ├── dev
 │   ├── index.html
 │   └── skeleton.css
