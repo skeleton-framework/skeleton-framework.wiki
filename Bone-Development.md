@@ -1,5 +1,6 @@
 ### Install Development Dependencies
-Skeleton Framework is developed with [node.js](https://nodejs.org),
+Skeleton Framework is developed with 
+[node.js](https://nodejs.org),
 [gulp](http://gulpjs.com/),
 and [postcss](https://github.com/postcss/postcss).
 
