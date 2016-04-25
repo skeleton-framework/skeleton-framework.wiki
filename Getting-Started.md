@@ -28,13 +28,13 @@ This is all you need to get started building your own awesome stuff with Skeleto
 ```
 Of particular note is this line
 ```html
-						<meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
 And these
 ```html
             <link rel="stylesheet" href="css/normalize.css">
             <link rel="stylesheet" href="css/skeleton.css">
-						<link rel="stylesheet" href="css/main.css">
+            <link rel="stylesheet" href="css/main.css">
 ```
 Normalize is recommended as it creates a clean slate for Skeleton Framework and your CSS.
 Pick up the latest version of Normalize [here](https://necolas.github.io/normalize.css/)
