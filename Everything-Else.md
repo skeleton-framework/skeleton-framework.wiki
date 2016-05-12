@@ -1,7 +1,7 @@
 Here we'll run through a handful of useful classes that Skeleton provides to spice up your layout and cover a handful of really common use cases.
 
 There's really not much to it, though, so you'd likely do well just 
-[reading the source](https://github.com/skeleton-framework/skeleton-framework/tree/master/src/css). No worries, it's short. :smile_cat:
+[reading the source](https://github.com/skeleton-framework/skeleton-framework/tree/master/src). No worries, it's short. :smile_cat:
 
 ## Text colors
 
@@ -51,7 +51,7 @@ Also, you can apply color classes to buttons, similar to text.
 Form fields can indicate validation state with some handy classes.
 
 ```html
-<input class="has-error />
+<input class="has-error" />
 <select class="has-success"></select>
 ```
 
