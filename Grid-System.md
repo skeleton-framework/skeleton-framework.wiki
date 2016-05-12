@@ -55,7 +55,7 @@ The grid, by default, is built on a system of _twelve columns_, so calculate you
 proportions accordingly.
 
 ```html
-    <!-- This content is laid out in three columns, 1/3 of the grid each (4 columns) -->
+    <!-- This content is laid out in three groups of columns, 1/3 of the grid each -->
     <div class="row">
         <div class="four columns">
         </div>
@@ -67,7 +67,7 @@ proportions accordingly.
         </div>
     </div>
 
-    <!-- This content is laid out in two columns, 1/2 the grid each (6 columns) -->
+    <!-- This content is laid out in two groups of columns, 1/2 the grid each -->
     <div class="row">
         <div class="six columns">
         </div>
@@ -86,12 +86,12 @@ rows will keep your layout from __looking crazy__.
 ```html
     <div class="row">
 
-        <!-- 1/2 of the grid (6 columns) -->
+        <!-- 1/2 of the grid -->
         <div class="six columns">
 
             <div class="row">
 
-                <!-- 1/3 of the parent column set (12 columns) -->
+                <!-- 1/3 of the parent column set -->
                 <div class="four columns">
 
                     <p> This content will take up 1/6 of the grid </p>
