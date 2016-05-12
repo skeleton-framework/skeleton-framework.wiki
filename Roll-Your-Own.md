@@ -7,23 +7,130 @@ It comes with a prebuilt version in the `dist` directory,
 but if you have particular needs, you can use the included build process 
 to reprocess the css files and create a custom version.
 
-First, open `src/skeleton.css` and tweak the values in the `:root` selector.
+First, open `src/core/_root.css` and tweak the values in the `:root` selector.
+
 ```css
-    :root {
-      --total-columns: 12;
-      --column-width: calc(100% / var(--total-columns));
-      --max-width: 1200px;
-      --gutter: 1rem;
-    }
+:root {
+  --total-columns: 12;
+  --column-width: calc(100% / var(--total-columns));
+  --max-width: 1200px;
+  --gutter: 1rem;
+
+  --font-family: "Raleway", "HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  --background-color: #fff;
+  --font-color: #222;
+
+  --link-color: #1EAEDB;
+  --link-color-hover: #0FA0CE;
+
+  --text-color-primary: #1EAEDB;
+  --text-color-danger: #e74c3c;
+  --text-color-success: #2ecc71;
+
+  --button-font-color: #555;
+  --button-font-color-enter: #333;
+  --button-font-color-active: #222;
+  --button-font-color-disabled: #888;
+
+  --button-background-color: transparent;
+
+  --button-border: 1px solid #BBB;
+  --button-border-color-enter: #888;
+  --button-border-color-active: #222;
+  --button-border-disabled: 1px solid #E3E3E3;
+
+  --primary-button-font-color: #FFF;
+  --primary-button-font-color-enter: #FFF;
+  --primary-button-font-color-active: #FFF;
+  --primary-button-font-color-disabled: #FFF;
+
+  --primary-button-background-color: #33C3F0;
+  --primary-button-background-color-enter: #1EAEDB;
+  --primary-button-background-color-active: #157b9b;
+  --primary-button-background-color-disabled: #7CD9F8;
+
+  --primary-button-border: 1px solid #33C3F0;
+  --primary-button-border-color-enter: #1EAEDB;
+  --primary-button-border-color-active: #157b9b;
+  --primary-button-border-color-disabled: #7CD9F8;
+
+  --success-button-font-color: #FFF;
+  --success-button-font-color-enter: #FFF;
+  --success-button-font-color-active: #FFF;
+  --success-button-font-color-disabled: #FFF;
+
+  --success-button-background-color: #2ecc71;
+  --success-button-background-color-enter: #27ae60;
+  --success-button-background-color-active: #2ecc71;
+  --success-button-background-color-disabled: #82e3aa;
+
+  --success-button-border: 1px solid #2ecc71;
+  --success-button-border-color-enter: #27ae60;
+  --success-button-border-color-active: #2ecc71;
+  --success-button-border-color-disabled: #82e3aa;
+
+  --danger-button-font-color: #FFF;
+  --danger-button-font-color-enter: #FFF;
+  --danger-button-font-color-active: #FFF;
+  --danger-button-font-color-disabled: #FFF;
+
+  --danger-button-background-color: #e74c3c;
+  --danger-button-background-color-enter: #c0392b;
+  --danger-button-background-color-active: #e74c3c;
+  --danger-button-background-color-disabled: #ee8377;
+
+  --danger-button-border: 1px solid #e74c3c;
+  --danger-button-border-color-enter: #c0392b;
+  --danger-button-border-color-active: #e74c3c;
+  --danger-button-border-color-disabled: #ee8377;
+
+  --form-background-color: #FFF;
+  --form-font-color: #222;
+  --form-border: 1px solid #D1D1D1;
+  --form-border-enter: 1px solid #33C3F0;
+  --form-border-enter-error: 1px solid #e74c3c;
+  --form-border-enter-success: 1px solid #2ecc71;
+
+  --code-background: #F1F1F1;
+  --code-border: 1px solid #E1E1E1;
+
+  --alert-font-color: #000;
+  --alert-border: 1px solid #000;
+  --alert-background-color: #FFF;
+
+  --alert-primary-font-color: #FFF;
+  --alert-primary-border: 1px solid #33C3F0;
+  --alert-primary-background-color: #33C3F0;
+
+  --alert-success-font-color: #FFF;
+  --alert-success-border: 1px solid #2ecc71;
+  --alert-success-background-color: #2ecc71;
+
+  --alert-danger-font-color: #FFF;
+  --alert-danger-border: 1px solid #e74c3c;
+  --alert-danger-background-color: #e74c3c;
+
+  --td-border-bottom: 1px solid #E1E1E1;
+
+  --border-radius: 4px;
+  --hr: 1px solid #E1E1E1;
+
+  --card-shift: -2px;
+  --card-active-border: #8A8A8A;
+  --card-border: #E1E1E1;
+  --card-shadow: #E1E1E1;
+  --card-anchor-color: #757575;
+}
 ```
+
 Messing with the `--max-width` and `--gutter` values should work just fine, 
 though tweaking the `--total-columns` could produce unexpected results. 
 If you try a 10 column layout and end up with 120% columns, document it and show us!
 
-Future releases will allow for overriding the stock colors, too, but for now we're 
-sticking with the basics.
+Most of your options here are for the colors of various parts of the layout, like buttons and text colors. Tweak to your heart's content!
 
-The build command for production is (for now, though subject to change) `gulp dist`. 
+The build command for production is (for now, though subject to change) `npm run build`. 
 This will run the css through various post-processors and spit out new versions of 
 the `.css` and `.min.css` files in the `dist` directory.
 
