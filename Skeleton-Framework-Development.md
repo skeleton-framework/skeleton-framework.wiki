@@ -13,10 +13,9 @@ In the project root folder run `npm install` to install the local dependencies.
 | ------------- | ------------- |
 | `npm start` | Runs `npm run watch` and `npm run serve`, and serves the dev build at 
 [localhost:3000](http://localhost:3000) with LiveReload enabled. |
-| `npm run build` | Creates a development build of Skeleton Framework. |
-| `npm run watch` | Watches the source dir and runs `npm run build` on changes. |
-| `npm run dist` | Creates the production ready, minified and non-minified versions 
+| `npm run build` | Creates the production ready, minified and non-minified versions 
 of Skeleton Framework. |
+| `npm run watch` | Watches the source dir and runs `npm run build` on changes. |
 
 ***
 
